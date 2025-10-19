@@ -1,0 +1,86 @@
+#root{
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* table{
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin: 0 auto;
+  border: 1px solid aliceblue;
+  border-collapse: collapse;
+  margin: 0 auto;
+  width: 80%;
+}
+
+th{
+  background-color: rgb(0, 58, 134);
+} */
+
+/* จัดตารางให้อยู่กลางหน้าจอ */
+/* .table-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  padding: 20px;
+} */
+
+/* สไตล์ตารางหลัก */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+/* ส่วนหัวของตาราง */
+th {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 14px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ช่องข้อมูล */
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s;
+}
+
+/* สลับสีแถว */
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* แถวเมื่อ hover */
+tr:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* สำหรับ responsive */
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    font-size: 12px;
+  }
+  th, td {
+    padding: 8px;
+  }
+}
